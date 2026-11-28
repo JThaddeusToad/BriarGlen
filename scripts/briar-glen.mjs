@@ -1228,7 +1228,7 @@ async function installAdventure() {
   await village.activate();
 }
 
-Hooks.once("init",()=>{ const mod=game.modules.get(MODULE_ID); if(mod) mod.api={installAdventure}; });
+Hooks.once("init",()=>{ const mod=game.modules.get(MODULE_ID); if(mod) mod.api={...(mod.api??{}),installAdventure}; });
 Hooks.once("ready",async()=>{
   if(!game.user.isGM) return;
   if(!game.macros.find(m=>m.name==="Briar Glen - Install Adventure")) {
@@ -1236,3 +1236,10 @@ Hooks.once("ready",async()=>{
     ui.notifications.info("Briar Glen: run the 'Briar Glen - Install Adventure' macro once.");
   }
 });
+
+// v0.10.0: shared helpers for scripts/session-two.mjs. No behaviour change for session one.
+export {
+  MODULE_ID, FLAG, marked, makeFolder, cloneNPC, applyActorArt, makeCivilianNPC,
+  wallSeg, polyWalls, caveMoveWall, caveMovePoly, makeMacro, makeRollTable,
+  makeSceneChatMacro, createTheaterScene
+};

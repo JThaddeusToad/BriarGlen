@@ -31,6 +31,33 @@
       "fog": "shared",
       "darkness": 0.88,
       "globalLight": false
+    },
+    "Northwick": {
+      "size": "4000x3000",
+      "grid": 100,
+      "distance": 5,
+      "tokenVision": true,
+      "fog": "shared",
+      "darkness": 0.1,
+      "globalLight": true
+    },
+    "Northwick Stables": {
+      "size": "4000x3000",
+      "grid": 100,
+      "distance": 5,
+      "tokenVision": true,
+      "fog": "shared",
+      "darkness": 0.1,
+      "globalLight": true
+    },
+    "Northern Watchtower": {
+      "size": "4000x3000",
+      "grid": 100,
+      "distance": 5,
+      "tokenVision": true,
+      "fog": "shared",
+      "darkness": 0.18,
+      "globalLight": true
     }
   },
   "theaterOfTheMind": {
@@ -44,7 +71,13 @@
       "Grikka's Parley",
       "The Old Shrine",
       "Scratch-Scratch Revealed",
-      "Triumph in Briar Glen"
+      "Triumph in Briar Glen",
+      "Northwick Arrival",
+      "Copper Lantern Inn",
+      "Northwick Market",
+      "The Goblin Prisoner",
+      "Northern Watchtower",
+      "Forgotten Passage"
     ]
   },
   "actorArt": {
@@ -57,7 +90,28 @@
       "Grikka One-Ear",
       "Beginner Goblin",
       "Giant Rat",
-      "Scratch-Scratch"
+      "Scratch-Scratch",
+      "Hilda Barleybrook",
+      "Captain Rowan Hale",
+      "Durgan Ironhand",
+      "Pella Quickstep",
+      "Sister Elowen",
+      "Finn Ashwood",
+      "Nibbik"
     ]
+  },
+  "sessionTwo": {
+    "version": "0.10.0",
+    "title": "Shadows Over Northwick",
+    "party": "4 level-1 PCs",
+    "installer": "BG2 - Install Session Two (additive; never touches character Actors, fog, or scenes 01-03 beyond one cave note)",
+    "layoutSource": "scripts/session-two.mjs S2_LAYOUT",
+    "artGenerator": "tools/make_session_two_art.py (placeholder art; replace files at the same name and size)",
+    "test": "node tools/test/session-two.test.mjs <package-dir>",
+    "handoutImages": {
+      "regional-map.png": "1800x1200",
+      "watchtower-map-fragment.png": "1800x1200",
+      "saint-arlen-illustration.png": "1200x1200"
+    }
   }
 }
