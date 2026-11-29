@@ -106,7 +106,7 @@
     "party": "4 level-1 PCs",
     "installer": "BG2 - Install Session Two (additive; never touches character Actors, fog, or scenes 01-03 beyond one cave note)",
     "layoutSource": "scripts/session-two.mjs S2_LAYOUT",
-    "artGenerator": "tools/make_session_two_art.py (placeholder art; replace files at the same name and size)",
+    "artGenerator": "tools/make_session_two_art.py (development placeholders; v0.10.1 ships final art at the same names and sizes)",
     "test": "node tools/test/session-two.test.mjs <package-dir>",
     "handoutImages": {
       "regional-map.png": "1800x1200",
